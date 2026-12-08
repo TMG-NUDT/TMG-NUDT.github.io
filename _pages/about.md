@@ -7,7 +7,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
-
 {% if site.google_scholar_stats_use_cdn %}
 {% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
 {% else %}
@@ -22,52 +21,53 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 # 🔬 Research Areas
 
 ## 🖥️ Next-generation Operating System
+
 - AIOS / LLM-Powered Agent OS
-- RISC-V oriented OS architecture design  
-- Mobile OS     
+- RISC-V oriented OS architecture design
+- Mobile OS
 - Embodied Intelligence OS
 
 ## 🤖 Large Language Model
+
 - LLM-Powered Agent
 - LLM Compression
 - LLM Knowledge Edit
 - LLM Security
 - LLM Fine-tuning
 - LLM Inference Acceleration
-- Multi-modal LLM 
-
+- Multi-modal LLM
 
 # 📝 Publications
 
-[//]: # (<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>)
 
-[//]: # ()
-[//]: # ()
-[//]: # (<div class='paper-box-text' markdown="1">)
+## 2027
 
-[//]: # ()
-[//]: # ()
-[//]: # ([Deep Residual Learning for Image Recognition]&#40;https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf&#41;)
+* Qianyue Li, Jie Yu, Xiaodong Liu, Bin Ji, Yueyu Wang, Xiaopeng Li, Jianling Li, Dorje Tashi, Shasha Li, Jun Ma. Q-TRIM: Keep the Memory, Trim the Context via Query-Conditioned Two-Stage Retrieval, **AAAI**.
+* Jinying Xiao, Bin Ji, Xiaopeng Li, Jianling Li, Xiaodong Liu, Jun Ma, Chao Wang. Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents, **AAAI**.
+* Jinying Xiao, Bin Ji, Jianling Li, Xiaopeng Li, Shasha Li, Xiaodong Liu, Jun Ma, Luxiang Guo, Jie Yu. T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory, **AAAI**.
+* Jinying Xiao, Bin Ji, Xiaopeng Li, Jianling Li, Jiacheng Jie, Xiaodong Liu, Jun Ma, Chao Wang, Nyima Tashi, Jie Yu. SkillSight: Calibrating Generic Content Bias for Skill Retrieval, **AAAI**.
 
-[//]: # ()
-[//]: # ()
-[//]: # (**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun)
-
-[//]: # ()
-[//]: # ()
-[//]: # ([**Project**]&#40;https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC&#41; <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>)
-
-[//]: # ()
-[//]: # (- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. )
-
-[//]: # ()
-[//]: # (</div>)
-
-[//]: # ()
-[//]: # (</div>)
 ## 2026
 
-- Xi Wang, Songlei Jian, Shasha Li, Xiaopeng Li, Zhaoye Li, Bin Ji, Baosheng Wang, Jie Yu. [JPU: Bridging Jailbreak Defense and Unlearning via On-Policy Path Rectification](https://arxiv.org/abs/2601.03005), **ACL**. 
+* Jinying Xiao, Bin Ji, Shasha Li, Xiaodong Liu, Jun Ma, Chao Wang, Wei Li, Ye Zhong, Xuan Xie, Qingbo Wu, Nyima Tashi, Jie Yu. ProjRot: Matching Rotations to Activation Structures for W4A4 LLM Quantization, **Information Processing & Management (IP&M)**.
+* Jinying Xiao, Ping Li, Jie Nie, Bin Ji, Shasha Li, Xiaodong Liu, Jun Ma, Qingbo Wu, Jie Yu. EMP: Enhance Memory in Data Pruning, **Data Mining and Knowledge Discovery (DMKD)**.
+* Qianyue Li, Bin Ji, Xiaodong Liu, Shasha Li, Xiaopeng Li, Yueyu Wang, Xinran Hong, Jun Ma, Jie Yu. SAPA: a Situation-Augmented Personalized Web Agent, **EMNLP Findings**.
+* Guojie Liu, Jianing Yang, Yiqi Wang, Zhouyang Jia, Long Peng, Bin Ji, Jie Yu. Exploring Anisotropy in Soft Prompt Compressors for Effective Context Compression, **PRICAI**.
+* Hao Xu, Shezheng Song, Long Peng, Xiaodong Liu, Xiaopeng Li, Jun Ma, Shasha Li, Jie Yu. Small Models, Fewer Heads, More Forgetting: Sparse Attention Fine-Tuning for SLM Continual Learning, **EMNLP**.
+* Shezheng Song, Hao Xu, Long Peng, Xiaopeng Li, Shasha Li, Jie Yu. HLoRA: Hierarchical Regularization on Combined Parameter Space for LoRA Fine-Tuning, **EMNLP**.
+
+* Hao Xu, Long Peng, Shezheng Song, Xinran Hong, Xiaodong Liu, Jun Ma, Shasha Li, Jie Yu, Xiaoguang Mao. Janus: Device-Heterogeneous Self-Speculative Decoding on Mobile NPUs, **ICCD**.
+* Changyi Hao, Xiaodong Liu, Bin Ji, Jun Ma, Shasha Li, Jie Yu. URGENT: Uncertainty-guided Adaptive Refinement for Grounding in GUI Agents, **DAI**.
+
+* Guojie Liu, Yiqi Wang, Yanfeng Yang, Wenqi Fan, Songlei Jian, Jianfeng Zhang, Jie Yu. [Cognitive Chunking for Soft Prompts: Accelerating Compressor Learning via Block-wise Causal Masking](https://aclanthology.org/2026.emnlp-main.1159/), **EMNLP**.
+* Ye Zhong, Jie Yu, Xiaodong Liu, Bin Ji, Shasha Li, Jun Ma, Xiaopeng Li, Jianling Li. Boosting Post-training Quantization via Salient-aware Pairing and Residual Compensation, **NLPCC**.
+* Xuan Xie, Jinzhu Kong, Xiaodong Liu, Bin Ji, Xiaofeng Fan, Linbo Li, Shasha Li, Jun Ma, Jie Yu. Boosting Post-Training Quantization for Large Language Models via Learnable Grids and Residuals, **NLPCC**.
+* Xuan Xie, Bin Ji, Xiaodong Liu, Jinzhu Kong, Xiaofeng Fan, Linbo Li, Shasha Li, Jun Ma, Jie Yu. Refining Large Language Model Quantization via Asymmetrically Scaled Affine Transformation, **NLPCC**.
+* Ye Xiao, Shezheng Song, Yi Ren, Shasha Li, Bin Ji, Xiaodong Liu, Jun Ma, Jie Yu. [Beyond Token Stacking: Multi-scale Visual Modulation and Adaptive Fused-feature Calibration for MLLMs](https://arxiv.org/pdf/2611.21168), **ACM MM 2026**.
+* Chenming Deng, Jing Wang, Jun Ma, Zhouyang Jia, Xiaoling Li, Jie Yu. OSChain: A Temporal-aware Knowledge Graph for Build Dependency Analysis and Multi-stage Provenance in Operating System Supply Chains, **UIC**.
+* 邓陈明，王静，马俊，贾周阳，余杰，李小玲，刘敏，刘美燕. 面向开源软件的二进制代码溯源技术综述,  **计算机工程与科学** .
+* Xi Wang, Songlei Jian, Shasha Li, Xiaopeng Li, Zhaoye Li, Bin Ji, Baosheng Wang, Jie Yu. [JPU: Bridging Jailbreak Defense and Unlearning via On-Policy Path Rectification](https://arxiv.org/abs/2601.03005), **ACL**.
+
 - Bin Ji, Huijun Liu, Shasha Li, Jun Ma, Jie Yu, See-Kiong Ng. [Evaluating Large Language Models on Named Entity Recognition](), **TNNLS**
 - Huijun Liu, Shasha Li, Bin Ji, Xiaohu Du, Xiaopeng Li, Jun Ma, Jie Yu. [SEAttack: A self-evolving jailbreak attack to induce toxic responses for non-toxic queries in large language models](), **IPM**
 - Shezheng Song, Shasha Li, Shan Zhao, Xiaopeng Li, Qian Wan, Jun Ma, Jie Yu. [Where Does Vision Meet Language? Understanding and Refining Visual Fusion in MLLMs via Contrastive Attention](), **CVPR**
@@ -85,7 +85,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - Xi Wang, Songlei Jian, Shasha Li, Xiaopeng Li, Bin Ji, Ma Jun, Xiaodong Liu, Jing Wang, Jianfeng Zhang, Jie Yu, Feilong Bao, Wangbaosheng. [Stand on The Shoulders of Giants: Building JailExpert from Previous Attack Experience](), **EMNLP(Oral)**
 - Wenzhu Wang, Ke Li, Bin Ji, Xiaodong Liu, Jie Yu, Qingbo Wu. [A survey of AI inference technologies for on-device systems](), **IoTJ**
 - Mingzhe Du, Luu A Tuan, Bin Ji, Qian Liu, See-Kiong Ng. [Mercury: A code efficiency benchmark for code large language models](), **NeurIPS**
-- Qingbo Wu, Jie Yu, Xiaodong Liu, Bin Ji, Jinzhu Kong, Wenzhu Wang. [Research on a New Operating System R&D Model Based on the Open Source Community](), **ISCSIC**
+- Qingbo Wu, Jie Yu, Xiaodong Liu, Bin Ji, Jinzhu Kong, Wenzhu Wang. [Research on a New Operating System R&amp;D Model Based on the Open Source Community](), **ISCSIC**
 - Xiaopeng Li, Shanwen Wang, Shasha Li, Shezheng Song, Bin Ji, Jun Ma, Jie Yu. [Rethinking Residual Distribution in Locate-then-Edit Model Editing](), **NeurIPS**
 - Bin Ji, Huijun Liu, Mingzhe Du, Shasha Li, Xiaodong Liu, Jun Ma, Jie Yu, See-Kiong Ng. [Towards Verifiable Text Generation with Generative Agent](https://ojs.aaai.org/index.php/AAAI/article/view/34599), **AAAI**
 - Zhilong Liu，Long Peng，Wenzhu Wang，Ke Li，Binrui Zeng，Jie Yu，and Xiaodong Liu. [Accelerating LLM Inference on RISC-V EdgeDevices via Vector Extension Optimization]() **ICIC**
@@ -97,7 +97,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - Mingzhe Du, Anh Tuan Luu, Bin Ji, Xiaobao Wu, Yuhao QING, Dong HUANG, Terry Yue Zhuo, Qian Liu, See-Kiong Ng. [CodeArena: A Collective Evaluation Platform for LLM Code Generation](https://arxiv.org/abs/2503.01295), **ACL 2025 System Demonstration Track**.
 - Mingzhe Du, Anh Tuan Luu, Xiaobao Wu, Yichong Huang, Yue Liu, Dong HUANG, Huijun Liu, Bin Ji, Jie M. Zhang, See-Kiong Ng. [Collective Bias Mitigation via Model Routing and Collaboration](https://openreview.net/forum?id=YWJYJduVej), **ICML workshop**
 - 纪斌, 刘晓东, 彭龙. [大模型时代智能操作系统现状与展望](), **CCCF-计算, 1(3)**
--  Zhang Ying, Lyu Chen, Chang Lu, Hong Yang, Ji Bin, Wei Ling-Yun. [Insights into the Opportunities and Development of Intelligent Healthcare: A Systematic Review of Automated ICD Coding Models Using the MIMIC Dataset](), **Digital Health**
+- Zhang Ying, Lyu Chen, Chang Lu, Hong Yang, Ji Bin, Wei Ling-Yun. [Insights into the Opportunities and Development of Intelligent Healthcare: A Systematic Review of Automated ICD Coding Models Using the MIMIC Dataset](), **Digital Health**
 - Shezheng Song , Xiaopeng Li , Shasha Li , Shan Zhao , Jie Yu, Jun Ma, Xiaoguang Mao , Weimin Zhang,Meng Wang. [How to Bridge the Gap Between Modalities: Survey on Multimodal Large Language Model](), **TKDE**
 
 ## 2024
@@ -112,13 +112,14 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - Jie Yu, Feilong Bao, NYIMA Tash, Luxiang Guo, Yongtao Tang, Shasha Li, Si Zheng, Xiaodong  Liu, Jun Ma, Zhuo Li, Yiqing Wang, Jianfeng Li. [基于通用大模型的民族语言大模型构建技术]()，**中文信息学报（CCF-T1）**
 
 ## 2023
+
 - Huijun Liu, Bin Ji, Jie Yu, Shasha Li, Jun Ma, Zibo Yi, Mengxue Du, Miaomiao Li, Jie Liu, Zeyao Mo. [A More Context-aware Approach for Textual Adversarial Attacks using Probability Difference-guided Beam Search](), **TKDE**
 - Mengxue Du, Shasha Li, Jie Yu, Jun Ma, Huijun Liu, Miaomiao Li, Bin Ji. [DADR: A Denoising Approach for Dense Retrieval Model Training](), **APWeb-WAIM**
 - Xi Deng, Shasha Li, Jie Yu, Jun Ma. [HM-Transformer: Hierarchical Multi-modalTransformer for Long Document Image Understanding](), **APWeb-WAIM**
 - Miaomiao Li, Jie Yu, Jun Ma, Shasha Li, Huijun Liu, Mengxue Du. [QAE: A Hard-label Textual Attack Considering the Comprehensive Quality of Adversarial Examples](), **NLPCC**
 - Yingwei Ma, Yue Yu, Shanshan Li, Zhouyang Jia, Jun Ma, Rulin Xu, Wei Dong, Xiangke Liao. [MulCS: Towards a Unified Deep Representation for Multilingual Code Search](), **SANER**
 - Jing Yang, Bin Ji, Shasha Li, Jun Ma, Long Peng, Jie Y. [Dynamic Multi-View Fusion Mechanism For Chinese Relation Extraction](), **PAKDD**
-- Xintong Zhang, Shasha Li, Bin Ji, Ting Wang. [Learning Well-Separated and Representative Prototypes for Few-Shot Event Detection](https://link.springer.com/chapter/10.1007/978-3-031-44696-2_23). NLPCC 
+- Xintong Zhang, Shasha Li, Bin Ji, Ting Wang. [Learning Well-Separated and Representative Prototypes for Few-Shot Event Detection](https://link.springer.com/chapter/10.1007/978-3-031-44696-2_23). NLPCC
 - Yi Bin, Wenhao Shi, Bin Ji, Jipeng Zhang, Yujuan Ding, Yang Yang. [Non-Autoregressive Sentence Ordering](https://aclanthology.org/2023.findings-emnlp.277/). EMNLP (Findings) 2023.
 
 ## 2022
@@ -152,6 +153,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - Jie Yu, Bin Ji, Shasha Li, Jun Ma, Huijun Liu. [面向中文医疗事件的联合抽取方法](), **计算机科学**
 
 ## 2020 and former
+
 - Bin Ji, Jie Yu, Shasha Li, Jun Ma, Qingbo Wu, Yusong Tan. [Span-based Joint Entity and Relation Extraction with Attention-based Span-specific and Contextual Semantic Representations](), **COLING**
 - Bin Ji, Shasha Li, Jie Yu, Jun Ma, Yusong Tan, Qingbo Wu, Huijun Liu, Yun Ji. [Research on Chinese medical named entity recognition based on collaborative cooperation of multiple neural network models](), **Journal of Biomedical Informatics**
 - Xiaohu Du, Jie Yu, Zibo Yi, Shasha Li, Jun Ma, Yusong Tan, and Qinbo Wu. [A Hybrid Adversarial Attack for Different Application Scenarios](), **Applied Sciences-Basel**
@@ -172,6 +174,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - Guan, Fei & Peng, Long & Perneel, Luc & Fayyad, Hasan & Timmerman, Martin. [ A Design That Incorporates Adaptive Reservation into Mixed-Criticality Systems](), **Scientific Programming**
 
 # 🎖 Honors and Awards
+
 - **2018** CHIP2018信息抽取竞赛，全国第二名
 - **2019** CCKS2019信息抽取竞赛，全国第一名
 - **2020** CCKS2020信息抽取竞赛，全国第三名
@@ -182,7 +185,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - **2024** 第四届厦门国际银行数创金融杯建模大赛，铜奖
 - **2025** 2025中国研究生操作系统开源创新大赛，全国二等奖
 - **2025** 第三届开放原子大赛，全国二等奖、三等奖
-
+- **2026** 第三届开放原子大赛，全国二等奖、三等奖
 
 # 🧑‍💻 Team Members
 
@@ -193,11 +196,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 **Jie Yu**  
 Jie Yu obtained his BS and PHD from the National University of Defense Technology (NUDT) in 2005 and 2010, supervised by Prof. Huowang Chen and Prof. Zhoujun Li. He was a Post-graduate intern at the National University of Singapore, supervised by Prof. Chang Ee-Chien during 2008-2009. Currently, he is a professor at NUDT.
 He focuses on system software, including security and performance in AI (mostly on NLP) and OS (mostly on Linux and Android).
-He has published more than 60 papers, including SIGCOMM, AAAI, ICSE, COLING, ICPP, SecureComm, ISPA etc. 
-
-**Email**: yj@nudt.edu.cn
-</div>
-</div>
+He has published more than 60 papers, including SIGCOMM, AAAI, ICSE, COLING, ICPP, SecureComm, ISPA etc.
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/marklin.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -209,10 +208,6 @@ He is an associate research fellow in Software Engineering Research Center, NUDT
 - Software engineering (ecosystem, dependency management)  
 He has published over 30 papers and built many engineering systems on Linux, Windows, and embedded systems.
 
-**Email**: majun@nudt.edu.cn
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/shasha.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Shasha Li**  
@@ -220,22 +215,14 @@ Shasha Li obtained her BS and PHD from NUDT in 2005 and 2011, supervised by Prof
 She was a post-graduate intern at MSRA supervised by Prof. Chin-Yew Lin (2008–2011).  
 Currently an associate professor in the School of Computer Science, NUDT.  
 Research interests: Natural Language Processing and Knowledge Graphs.  
-Published 40+ papers in ACL, COLING, TKDE, IPM, etc.  
-
-**Email**: shashali@nudt.edu.cn
-</div>
-</div>
+Published 40+ papers in ACL, COLING, TKDE, IPM, etc.
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lxd.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Xiaodong Liu**  
 Received BS and Ph.D. in Computer Science and Technology from NUDT (2007, 2013).  
 Currently an associate professor at NUDT.  
-Research: Desktop OS, Software Engineering, Troubleshooting.  
-
-**Email**: liuxiaodong@nudt.edu.cn
-</div>
-</div>
+Research: Desktop OS, Software Engineering, Troubleshooting.
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/pl.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -246,20 +233,12 @@ Research topics:
 - Real-time & Mobile OS  
 - Embedded Systems  
 - Robotics Software Frameworks
-- Intelligent Control Systems  
-
-**Email**: penglong@nudt.edu.cn
-</div>
-</div>
+- Intelligent Control Systems
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/wangjing.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Jing Wang**  
 Jing Wang received her BS and Ph.D in Computer Science and Technology from the National University of Defense Technology (NUDT), China in 2008 and 2019, respectively. Currently she works as an assistant research fellow at NUDT.Her research focuses on operating system，software engineering.
-
-**Email**: wangjing@nudt.edu.cn
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/jb.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -271,10 +250,6 @@ Research topics:
 - LLM Compression 
 - Text Generation with Citations
 
-**Email**: jibin@nudt.edu.cn
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/liuhuijun.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Huijun Liu**  
@@ -283,10 +258,6 @@ Huijun Liu received her B.S. degree in Computer Science and Technology from the 
 - Security of LLM-Powered Agents
 - Security of Embodied AI Operating Systems
 
-**Email**: liuhuijun@nudt.edu.cn
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lizhuo.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Zhuo Li**  
@@ -294,7 +265,29 @@ Zhuo Li received his B.S. degree in Information and Computing Science from Hunan
 Research topic:
 - Intelligent Operating Systems
 
-**Email**: lizhuo@nudt.edu.cn
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/wangshangwe.jpg' alt="sym" width=300></div></div>
+<div class='paper-box-text' markdown="1">
+**Shangwen Wang**  
+Shangwen Wang received his Ph.D. degree from the National University of Defense Technology (NUDT), Changsha, China, in 2023. He is currently an assistant professor at NUDT. His current research interests include:
+- AI & SE
+- Software Testing
+- Software Security
+- Software Supply Chain
+
+He has published papers in highly regarded journals and conferences, such as IEEE TSE, ACM TOSEM, CCS, OOPSLA, ICSE, FSE, ASE, ISSTA, etc. He serves as the associate editor for IEEE TSE, and as reviewers on ACM TOSEM, CCS, ICSE, FSE, ASE, ISSTA, etc.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/zhangyi.jpg' alt="sym" width=300></div></div>
+<div class='paper-box-text' markdown="1">
+**Yi Zhang**  
+Yi Zhang received his Ph.D. degree in Computer Science and Technology from the National University of Defense Technology (NUDT) in 2024, supervised by Prof. Xinwang Liu and Prof. En Zhu. He is currently an assistant researcher at the School of Computer, NUDT. His current research interests include:
+- Machine Learning
+- Unsupervised Learning
+- Agent OS
+
+He has published more than 20 peer-reviewed papers in conferences and journals such as NeurIPS, ICML, ICCV, ICLR, CVPR, ACM MM, AAAI, IEEE T-PAMI, IEEE T-IP, IEEE T-MM, IEEE T-NNLS, INFFUS, etc.
 </div>
 </div>
 
@@ -306,18 +299,10 @@ Jianling Li received her B.S. in Computer Science and Technology from Northweste
 - Controllable Generation with LLMs
 - LLM Evaluation and Benchmarking
 
-**Email**: jianlingl@tju.edu.cn
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lixiaopeng.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Xiaopeng Li**  
 Xiaopeng Li received his Doctor of Engineering degree from National University of Defense Technology in 2026. He is currently a postdoctoral researcher at the same university. His main research interests cover large language model (LLM) editing, LLM-Powered Agents, and LLM-Powered Agent OS.
-
-**Email**: xiaopengli@nudt.edu.cn
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/tangyongtao.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -328,19 +313,25 @@ Research topics:
 - Whole-body Control Models & Hardware Abstraction
 - Multi-modal Entity Linking
 
-**Email**: tangyt@nudt.edu.cn
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/dorjetashi.jpg' alt="sym" width=300></div></div>
+<div class='paper-box-text' markdown="1">
+**Dorje Tashi**  
+Dorje Tashi, Ph.D., is a postdoctoral researcher at the National University of Defense Technology. His main research interests include:
+- Pattern Recognition
+- Large Models
+- Natural Language Processing
+
+He earned his Ph.D. from Tibet University, where he studied under Academician Nima Zhaxi. He has participated in more than 10 national key R&D programs, key artificial intelligence projects, and provincial- and ministerial-level research projects, and has published over 20 academic papers. He has received the 2023 Tibet Autonomous Region Science and Technology Award (First Prize), the National Scholarship for Doctoral Students, the Doctoral Dissertation Incentive Program of the Computer Branch of the Chinese Institute of Electronics, and the Outstanding Doctoral Dissertation Award from Tibet University, among other honors.
+
+Email: 1336786645@qq.com
 </div>
 </div>
 
-<!-- ## 🎓 Postdoctoral Researchers
-- **Zhuo Li** ｜Next-generation OS ｜ --
-- **Xiaopeng Li** ｜LLM Powered Agent OS ｜ xiaopengli@nudt.edu.cn
-- **Jianling Li** ｜Agent Plan ｜ jianlingl@nudt.edu.cn
-- **Yongtao Tang** ｜ Embodied Intelligence OS ｜ tangyongtao18@nudt.edu.cn -->
 
 ---
 
-## 🥇 Ph.D. Students 
+## 🥇 Ph.D. Students
+
 - **Xi Wang** ｜ LLM Jailbreak ｜ wx_23ndt@nudt.edu.cn
 - **Hao Xu** ｜ Edge LLM ｜ xuhao19@nudt.edu.cn
 - **Qianyue Li** ｜ LLM-Powered Agent ｜ li_qianyue@nudt.edu.cn
@@ -351,10 +342,14 @@ Research topics:
 - **Litiao Qiu** ｜ LLM Inference Acceleration ｜ 24b903134@stu.hit.edu.cn
 - **Feng Mo** ｜ Embodied Intelligence OS ｜ mofeng711@163.com
 - **Jinhan Deng** ｜ Software Supply Chain Security ｜ djh_ntdt@nudt.edu.cn
+- **Qiang Wan** ｜ Agent Planning ｜ wanqiang@nudt.edu.cn
+- **Xin Yi** ｜ LLM-Powered Agent ｜ y_x@nudt.edu.cn
+- **Qianhong Zhang** ｜ Low Resource Language Model ｜ zhangqh202503@163.com
 
 ---
 
 ## 🥈 Master Students
+
 - **Wei Li** ｜ LLM Fine-tuning ｜ liweil@nudt.edu.cn
 - **Qingxiao Zhang** ｜ LLM Inference Acceleration ｜ zhangqxnudt@nudt.ecu.cn
 - **Jiahao Zhong** ｜ GPU Software Stack ｜ zhongjiahao2@nudt.edu.cn
@@ -373,61 +368,67 @@ Research topics:
 - **Yuxiang Chen** ｜ LM-powered Agents ｜ chenyuxiang25@nudt.edu.cn
 - **Zhaoyang Wang** ｜ Embodied Intelligence ｜ wangzhaoyang123@nudt.edu.cn
 - **Yuxuan Yang** ｜ Operator Optimization ｜ yyxuan@nudt.edu.cn
-
+- **Jinhan Zhang** ｜ Agent Memory ｜ zhangjinhan20031@nudt.edu.cn
+- **Yinghao Zhao** ｜ LLM-Powered Agent ｜ zhaoyinghao26@nudt.edu.cn
+- **Yizhi Wang** ｜ LLM Training ｜ 2874596590@qq.com
+- **Shaochen Liu** ｜ Embodied Agent ｜ lsc@nudt.edu.cn
+- **Xu Wang** ｜ Edge AI Optimization ｜ wangxu0213@nudt.edu.cn
+- **Haiyang Zhou** ｜ Embodied Intelligence ｜ 18235123377@163.com
 
 ---
 
 ## 🎓 Alumni
 
 ### 🥇 Ph.D.
-- **2026 (2023.09 – 2026.06)** 
-  - **Xiaopeng Li** ｜ Postdoc at National University of Defense Technology ｜ LLM Knowledge Edit｜ xiaopengli@nudt.edu.cn 
-- **2026 (2022.09 – 2026.06)**  
-  - **Shezheng Song** ｜ Hefei University of Technology ｜ Multi-Modal LLM ｜ ssz614@nudt.edu.cn  
-- **2026 (2021.09 – 2026.06)**  
-  - **Yongtao Tang** ｜ Postdoc at National University of Defense Technology ｜ Multi-Modal LLM ｜ tangyongtao18@nudt.edu.cn  
-- **2024 (2018.09 – 2024.06)**  
-  - **Huijun Liu** ｜ Postdoc at National University of Singapore ｜ LLM Security ｜ liuhuijun@nudt.edu.cn  
-- **2022 (2018.09 – 2022.06)**  
-  - **Bin Ji** ｜ Postdoc at National University of Singapore ｜ LLM Agent ｜ jibin@nudt.edu.cn  
-- **2021 (2017.09 – 2021.12)**  
-  - **Zibo Yi** ｜ National Institute in Beijing ｜ Artificial Intelligence Security ｜ yizibo14@nudt.edu.cn  
-  - **Shaoduo Gan** ｜  National Institute in Beijing ｜ Distributed Machine Learning ｜ ganshaoduo@nudt.edu.cn  
+
+- **2026 (2023.09 – 2026.06)**
+  - **Xiaopeng Li** ｜ Postdoc at National University of Defense Technology ｜ LLM Knowledge Edit｜ xiaopengli@nudt.edu.cn
+- **2026 (2022.09 – 2026.06)**
+  - **Shezheng Song** ｜ Hefei University of Technology ｜ Multi-Modal LLM ｜ ssz614@nudt.edu.cn
+- **2026 (2021.09 – 2026.06)**
+  - **Yongtao Tang** ｜ Postdoc at National University of Defense Technology ｜ Multi-Modal LLM ｜ tangyongtao18@nudt.edu.cn
+- **2024 (2018.09 – 2024.06)**
+  - **Huijun Liu** ｜ Postdoc at National University of Singapore ｜ LLM Security ｜ liuhuijun@nudt.edu.cn
+- **2022 (2018.09 – 2022.06)**
+  - **Bin Ji** ｜ Postdoc at National University of Singapore ｜ LLM Agent ｜ jibin@nudt.edu.cn
+- **2021 (2017.09 – 2021.12)**
+  - **Zibo Yi** ｜ National Institute in Beijing ｜ Artificial Intelligence Security ｜ yizibo14@nudt.edu.cn
+  - **Shaoduo Gan** ｜  National Institute in Beijing ｜ Distributed Machine Learning ｜ ganshaoduo@nudt.edu.cn
 
 ### 🥈 Master
+
 - **2026 (2023.09 - 2026.06)**
   - **Binrui Zeng** ｜ Shenzhen Zhuoyu Technology ｜LLM Compression ｜ zengbinrui@nudt.edu.cn
-  - **Zhilong Liu** ｜ KylinSoft Corporation ｜Next-generation OS｜ liuzhilong23@nudt.edu.cn  
-  - **Xinran Hong** ｜ KylinSoft Corporation ｜Next-generation OS ｜ hongxinran@nudt.edu.cn  
-  - **Zhuoyi Huang** ｜ -- ｜Next-generation OS ｜ 1586699654@qq.com 
+  - **Zhilong Liu** ｜ KylinSoft Corporation ｜Next-generation OS｜ liuzhilong23@nudt.edu.cn
+  - **Xinran Hong** ｜ KylinSoft Corporation ｜Next-generation OS ｜ hongxinran@nudt.edu.cn
+  - **Zhuoyi Huang** ｜ -- ｜Next-generation OS ｜ 1586699654@qq.com
 - **2026 (2022.09 - 2026.06)**
-  - **Chuang Zhang** ｜ -- ｜Operating System and Knowledge Graph ｜ --  
-- **2024 (2021.09 – 2024.06)**  
-  - **Miaomiao Li** ｜ XingWang ｜ Artificial Intelligence Security ｜ limiaomiao21@nudt.edu.cn  
-- **2023 (2020.09 – 2023.06)**  
-  - **Jing Yang** ｜ Huawei ｜ Information Extraction ｜ yangjing2036@126.com  
-  - **Xi Deng** ｜ -- ｜ Text Assessment ｜ deng@nudt.edu.cn  
-  - **Mengxue Du** ｜ -- ｜ Information Retrieval ｜ dumengxuenudt@nudt.edu.cn  
-- **2022 (2019.09 – 2022.06)**  
-  - **Wuhang Lin** ｜ NetEase SSP Offer ｜ Text Summarization ｜ wuhanglin@nudt.edu.cn  
-- **2021 (2019.09 – 2021.12)**  
-  - **Hao Xu** ｜ Work @ Guangdong ｜ Web Operating System ｜ xuhao19@nudt.edu.cn  
-- **2020 (2018.09 – 2021.06)**  
-  - **Xiaohu Du** ｜ Ph.D. @ HUST ｜ Artificial Intelligence Security ｜ xhdu18@foxmail.com  
-  - **Jianling Li** ｜ Ph.D. @ Tianjin University ｜ Text Summarization ｜ jianlingl@nudt.edu.cn  
-  - **Yongtao Tang** ｜ Ph.D. @ NUDT ｜ Information Extraction ｜ tangyongtao18@nudt.edu.cn  
-  - **Yijia Liu** ｜ Work @ Changsha Bank Head Office ｜ Information Extraction  
-- **2019 (2017.06 – 2019.12)**  
-  - **Dongyang Liang** ｜ Work @ Zhejiang ｜ Sci & Tech Literature Mining ｜ liangdongyang10@yeah.net  
-- **2018 (2015.09 – 2018.06)**  
-  - **Lu Si** ｜ Ph.D. @ Tsinghua University ｜ Big Data & Knowledge Graph ｜ lusi@ubuntukylin.com  
-  - **Jie Lin** ｜ Work @ Sichuan ｜ Big Data & Knowledge Graph ｜ mr_lin0215@163.com  
-- **2017 (2014.09 – 2017.06)**  
-  - **Shaoduo Gan** ｜ Ph.D. @ ETH Zurich ｜ Distributed Machine Learning ｜ ganshaoduo@nudt.edu.cn  
-  - **Zibo Yi** ｜ Ph.D. @ NUDT ｜ Artificial Intelligence Security ｜ yizibo14@nudt.edu.cn  
-  - **Qi Zhang** ｜ Work @ Guangdong ｜ Distributed Operating System  
+  - **Chuang Zhang** ｜ -- ｜Operating System and Knowledge Graph ｜ --
+- **2024 (2021.09 – 2024.06)**
+  - **Miaomiao Li** ｜ XingWang ｜ Artificial Intelligence Security ｜ limiaomiao21@nudt.edu.cn
+- **2023 (2020.09 – 2023.06)**
+  - **Jing Yang** ｜ Huawei ｜ Information Extraction ｜ yangjing2036@126.com
+  - **Xi Deng** ｜ -- ｜ Text Assessment ｜ deng@nudt.edu.cn
+  - **Mengxue Du** ｜ -- ｜ Information Retrieval ｜ dumengxuenudt@nudt.edu.cn
+- **2022 (2019.09 – 2022.06)**
+  - **Wuhang Lin** ｜ NetEase SSP Offer ｜ Text Summarization ｜ wuhanglin@nudt.edu.cn
+- **2021 (2019.09 – 2021.12)**
+  - **Hao Xu** ｜ Work @ Guangdong ｜ Web Operating System ｜ xuhao19@nudt.edu.cn
+- **2020 (2018.09 – 2021.06)**
+  - **Xiaohu Du** ｜ Ph.D. @ HUST ｜ Artificial Intelligence Security ｜ xhdu18@foxmail.com
+  - **Jianling Li** ｜ Ph.D. @ Tianjin University ｜ Text Summarization ｜ jianlingl@nudt.edu.cn
+  - **Yongtao Tang** ｜ Ph.D. @ NUDT ｜ Information Extraction ｜ tangyongtao18@nudt.edu.cn
+  - **Yijia Liu** ｜ Work @ Changsha Bank Head Office ｜ Information Extraction
+- **2019 (2017.06 – 2019.12)**
+  - **Dongyang Liang** ｜ Work @ Zhejiang ｜ Sci & Tech Literature Mining ｜ liangdongyang10@yeah.net
+- **2018 (2015.09 – 2018.06)**
+  - **Lu Si** ｜ Ph.D. @ Tsinghua University ｜ Big Data & Knowledge Graph ｜ lusi@ubuntukylin.com
+  - **Jie Lin** ｜ Work @ Sichuan ｜ Big Data & Knowledge Graph ｜ mr_lin0215@163.com
+- **2017 (2014.09 – 2017.06)**
+  - **Shaoduo Gan** ｜ Ph.D. @ ETH Zurich ｜ Distributed Machine Learning ｜ ganshaoduo@nudt.edu.cn
+  - **Zibo Yi** ｜ Ph.D. @ NUDT ｜ Artificial Intelligence Security ｜ yizibo14@nudt.edu.cn
+  - **Qi Zhang** ｜ Work @ Guangdong ｜ Distributed Operating System
   - **Qintao Shen** ｜ Ph.D. @ Institute of Information Engineering, CAS ｜ System Security
-
 
 # 🌏 Attend Conference
 
@@ -488,7 +489,6 @@ In 2025, TMG group held a spring outing activity.
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/spring_2025_2.jpg' alt="sym" width="100%"></div></div>
 </div>
 
-
 ## 2024
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/springactivity2024.jpg' alt="sym" width="100%"></div></div>
@@ -525,3 +525,23 @@ In 2021, the research group organized an activity, and everyone spent a happy an
 In 2020, some members of our research group went to Nanchang to attend the CCKS20 conference and visited some local historical sites and scenic spots.
 </div>
 </div>
+
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
+[//]: #
