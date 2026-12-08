@@ -283,6 +283,7 @@ Shangwen Wang received his Ph.D. degree from the National University of Defense 
 - Software Testing
 - Software Security
 - Software Supply Chain
+
 He has published papers in highly regarded journals and conferences, such as IEEE TSE, ACM TOSEM, CCS, OOPSLA, ICSE, FSE, ASE, ISSTA, etc. He serves as the associate editor for IEEE TSE, and as reviewers on ACM TOSEM, CCS, ICSE, FSE, ASE, ISSTA, etc.
 </div> </div>
 
@@ -293,6 +294,7 @@ Yi Zhang received his Ph.D. degree in Computer Science and Technology from the N
 - Machine Learning
 - Unsupervised Learning
 - Agent OS
+
 He has published more than 20 peer-reviewed papers in conferences and journals such as NeurIPS, ICML, ICCV, ICLR, CVPR, ACM MM, AAAI, IEEE T-PAMI, IEEE T-IP, IEEE T-MM, IEEE T-NNLS, INFFUS, etc.
 </div> </div>
 
@@ -438,6 +440,21 @@ Email: 1336786645@qq.com
   - **Qintao Shen** ｜ Ph.D. @ Institute of Information Engineering, CAS ｜ System Security
 
 # 🌏 Attend Conference
+
+## 2026
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/计算机分会年会_2026.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+In 2026, some students and faculty from our research group attended the 2026 Computer Technology and Application Conference held in Beijing, where they learned about the cutting-edge research on operating systems and LLM inference systems and exchanged ideas.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/2024_jiaxin.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+In December 2024, some students from our research group attended the Annual Conference of the Chinese Information Processing Society held in Jiaxing, Zhejiang.
+</div>
+</div>
+
 
 ## 2024
 
