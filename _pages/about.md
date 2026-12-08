@@ -266,7 +266,7 @@ Research topic:
 - Intelligent Operating Systems
 
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/wangshangwe.jpg' alt="sym" width=300></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/wangshangwen.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Shangwen Wang**  
 Shangwen Wang received his Ph.D. degree from the National University of Defense Technology (NUDT), Changsha, China, in 2023. He is currently an assistant professor at NUDT. His current research interests include:
