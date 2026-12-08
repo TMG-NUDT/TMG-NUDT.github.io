@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-The TMG research group is a vibrant and innovative team dedicated to advancing the frontiers of artificial intelligence, next-generation operating systems, and intelligent system software. Founded by Professor **Jie Yu**, director of the Domestic Basic Software Engineering Research Center at College of Computer Science and Technology, National University of Defense Technology (NUDT), TMG brings together passionate researchers, industry experts, and talented students to drive groundbreaking discoveries and real-world applications in emerging technologies.
+The TMG research group is a vibrant and innovative team dedicated to advancing the frontiers of artificial intelligence, next-generation operating systems, and intelligent system software. Founded by Professor **Jie Yu**, director of the Institute of Software Engineering at College of Computer Science and Technology, National University of Defense Technology (NUDT), TMG brings together passionate researchers, industry experts, and talented students to drive groundbreaking discoveries and real-world applications in emerging technologies.
 
 # 🔬 Research Areas
 
@@ -194,7 +194,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/jack.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Jie Yu**  
-Jie Yu obtained his BS and PHD from the National University of Defense Technology (NUDT) in 2005 and 2010, supervised by Prof. Huowang Chen and Prof. Zhoujun Li. He was a Post-graduate intern at the National University of Singapore, supervised by Prof. Chang Ee-Chien during 2008-2009. Currently, he is a professor at NUDT.
+Jie Yu obtained his BS and PHD from the National University of Defense Technology (NUDT) in 2005 and 2010, supervised by Prof. Huowang Chen and Prof. Zhoujun Li. He was a Post-graduate intern at the National University of Singapore, supervised by Prof. Chang Ee-Chien during 2008-2009. Currently, he is a professor at NUDT and a **Changjiang Distinguished Professor**.
 He focuses on system software, including security and performance in AI (mostly on NLP) and OS (mostly on Linux and Android).
 He has published more than 60 papers, including SIGCOMM, AAAI, ICSE, COLING, ICPP, SecureComm, ISPA etc.
 </div> </div>
@@ -203,7 +203,7 @@ He has published more than 60 papers, including SIGCOMM, AAAI, ICSE, COLING, ICP
 <div class='paper-box-text' markdown="1">
 **Jun Ma**  
 Jun Ma obtained his BS and PHD from NUDT in 2005 and 2011, supervised by Prof. Zhiying Wang.  
-He is an associate research fellow in Software Engineering Research Center, NUDT. His research focuses on:
+He is a research fellow in Software Engineering Research Center, NUDT. His research focuses on:
 - Operating systems (architecture, kernel, security, desktop)
 - Information security (access control, trust computing, DLP, recovery)
 - Software engineering (ecosystem, dependency management)  
@@ -215,7 +215,7 @@ He has published over 30 papers and built many engineering systems on Linux, Win
 **Shasha Li**  
 Shasha Li obtained her BS and PHD from NUDT in 2005 and 2011, supervised by Prof. Huowang Chen and Prof. Zhoujun Li.  
 She was a post-graduate intern at MSRA supervised by Prof. Chin-Yew Lin (2008–2011).  
-Currently an associate professor in the School of Computer Science, NUDT.  
+Currently a professor in the School of Computer Science, NUDT.  
 Research interests: Natural Language Processing and Knowledge Graphs.  
 Published 40+ papers in ACL, COLING, TKDE, IPM, etc.
 </div> </div>
@@ -232,7 +232,7 @@ Research: Desktop OS, Software Engineering, Troubleshooting.
 <div class='paper-box-text' markdown="1">
 **Long Peng**  
 BS & MS from NUDT (2009, 2012), Ph.D. from Vrije Universiteit Brussel (2017).  
-Currently an assistant research fellow at NUDT.  
+Currently an associate research fellow at NUDT.  
 Research topics:
 - Real-time & Mobile OS  
 - Embedded Systems  
@@ -249,7 +249,7 @@ Jing Wang received her BS and Ph.D in Computer Science and Technology from the N
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/jb.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Bin Ji**  
-Bin Ji received his BS in Computer Science from Shandong University, China, in 2014 and his Ph.D in Computer Science from the National University of Defense Technology (NUDT), China, in 2022. He was a Research Fellow at the Institute of Data Science, National University of Singapore, from 2023 to 2024. Currentl,y he works as an assistant research fellow at NUDT. 
+Bin Ji received his BS in Computer Science from Shandong University, China, in 2014 and his Ph.D in Computer Science from the National University of Defense Technology (NUDT), China, in 2022. He was a Research Fellow at the Institute of Data Science, National University of Singapore, from 2023 to 2024. Currently, he works as an associate research fellow at NUDT. 
 Research topics:
 - LLM-Powered Agent
 - LLM-Powered Agent OS
@@ -269,7 +269,7 @@ Huijun Liu received her B.S. degree in Computer Science and Technology from the 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lizhuo.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Zhuo Li**  
-Zhuo Li received his B.S. degree in Information and Computing Science from Hunan University of Science and Technology in 2016, and his Ph.D. degree from the University of Chinese Academy of Sciences in 2023. During his Ph.D. study, he was awarded a scholarship by the China Scholarship Council (CSC) in 2021 and studied at Ghent University, Belgium. In July 2023, he joined the College of Computer Science and Technology, National University of Defense Technology (NUDT), as a Postdoctoral Researcher under the supervision of Prof. Jie Yu. Currently, he is an Assistant Research Fellow at NUDT.
+Zhuo Li received his B.S. degree in Information and Computing Science from Hunan University of Science and Technology in 2016, and his Ph.D. degree from the University of Chinese Academy of Sciences in 2023. During his Ph.D. study, he was awarded a scholarship by the China Scholarship Council (CSC) in 2021 and studied at Ghent University, Belgium. In July 2023, he joined the College of Computer Science and Technology, National University of Defense Technology (NUDT), as a Postdoctoral Researcher under the supervision of Prof. Jie Yu. Currently, he is an associate research fellow at NUDT.
 Research topic:
 - Intelligent Operating Systems
 </div> </div>
@@ -285,17 +285,6 @@ Shangwen Wang received his Ph.D. degree from the National University of Defense 
 - Software Supply Chain
 
 He has published papers in highly regarded journals and conferences, such as IEEE TSE, ACM TOSEM, CCS, OOPSLA, ICSE, FSE, ASE, ISSTA, etc. He serves as the associate editor for IEEE TSE, and as reviewers on ACM TOSEM, CCS, ICSE, FSE, ASE, ISSTA, etc.
-</div> </div>
-
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/zhangyi.jpg' alt="sym" width=300></div></div>
-<div class='paper-box-text' markdown="1">
-**Yi Zhang**  
-Yi Zhang received his Ph.D. degree in Computer Science and Technology from the National University of Defense Technology (NUDT) in 2024, supervised by Prof. Xinwang Liu and Prof. En Zhu. He is currently an assistant researcher at the School of Computer, NUDT. His current research interests include:
-- Machine Learning
-- Unsupervised Learning
-- Agent OS
-
-He has published more than 20 peer-reviewed papers in conferences and journals such as NeurIPS, ICML, ICCV, ICLR, CVPR, ACM MM, AAAI, IEEE T-PAMI, IEEE T-IP, IEEE T-MM, IEEE T-NNLS, INFFUS, etc.
 </div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lijianling.jpg' alt="sym" width=300></div></div>
@@ -396,7 +385,7 @@ Email: 1336786645@qq.com
   - **Shezheng Song** ｜ Hefei University of Technology ｜ Multi-Modal LLM ｜ ssz614@nudt.edu.cn
 - **2026 (2021.09 – 2026.06)**
   - **Yongtao Tang** ｜ Postdoc at National University of Defense Technology ｜ Multi-Modal LLM ｜ tangyongtao18@nudt.edu.cn
-- **2024 (2018.09 – 2024.06)**
+- **2024 (2020.09 – 2024.06)**
   - **Huijun Liu** ｜ Postdoc at National University of Singapore ｜ LLM Security ｜ liuhuijun@nudt.edu.cn
 - **2022 (2018.09 – 2022.06)**
   - **Bin Ji** ｜ Postdoc at National University of Singapore ｜ LLM Agent ｜ jibin@nudt.edu.cn
