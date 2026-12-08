@@ -449,12 +449,6 @@ In 2026, some students and faculty from our research group attended the 2026 Com
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/2024_jiaxin.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-In December 2024, some students from our research group attended the Annual Conference of the Chinese Information Processing Society held in Jiaxing, Zhejiang.
-</div>
-</div>
-
 
 ## 2024
 
