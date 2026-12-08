@@ -197,6 +197,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 Jie Yu obtained his BS and PHD from the National University of Defense Technology (NUDT) in 2005 and 2010, supervised by Prof. Huowang Chen and Prof. Zhoujun Li. He was a Post-graduate intern at the National University of Singapore, supervised by Prof. Chang Ee-Chien during 2008-2009. Currently, he is a professor at NUDT.
 He focuses on system software, including security and performance in AI (mostly on NLP) and OS (mostly on Linux and Android).
 He has published more than 60 papers, including SIGCOMM, AAAI, ICSE, COLING, ICPP, SecureComm, ISPA etc.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/marklin.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -207,6 +208,7 @@ He is an associate research fellow in Software Engineering Research Center, NUDT
 - Information security (access control, trust computing, DLP, recovery)
 - Software engineering (ecosystem, dependency management)  
 He has published over 30 papers and built many engineering systems on Linux, Windows, and embedded systems.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/shasha.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -216,6 +218,7 @@ She was a post-graduate intern at MSRA supervised by Prof. Chin-Yew Lin (2008–
 Currently an associate professor in the School of Computer Science, NUDT.  
 Research interests: Natural Language Processing and Knowledge Graphs.  
 Published 40+ papers in ACL, COLING, TKDE, IPM, etc.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lxd.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -223,6 +226,7 @@ Published 40+ papers in ACL, COLING, TKDE, IPM, etc.
 Received BS and Ph.D. in Computer Science and Technology from NUDT (2007, 2013).  
 Currently an associate professor at NUDT.  
 Research: Desktop OS, Software Engineering, Troubleshooting.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/pl.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -234,11 +238,13 @@ Research topics:
 - Embedded Systems  
 - Robotics Software Frameworks
 - Intelligent Control Systems
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/wangjing.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Jing Wang**  
 Jing Wang received her BS and Ph.D in Computer Science and Technology from the National University of Defense Technology (NUDT), China in 2008 and 2019, respectively. Currently she works as an assistant research fellow at NUDT.Her research focuses on operating system，software engineering.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/jb.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -249,6 +255,7 @@ Research topics:
 - LLM-Powered Agent OS
 - LLM Compression 
 - Text Generation with Citations
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/liuhuijun.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -257,6 +264,7 @@ Huijun Liu received her B.S. degree in Computer Science and Technology from the 
 - Security of Large Language Models
 - Security of LLM-Powered Agents
 - Security of Embodied AI Operating Systems
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lizhuo.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -264,6 +272,7 @@ Huijun Liu received her B.S. degree in Computer Science and Technology from the 
 Zhuo Li received his B.S. degree in Information and Computing Science from Hunan University of Science and Technology in 2016, and his Ph.D. degree from the University of Chinese Academy of Sciences in 2023. During his Ph.D. study, he was awarded a scholarship by the China Scholarship Council (CSC) in 2021 and studied at Ghent University, Belgium. In July 2023, he joined the College of Computer Science and Technology, National University of Defense Technology (NUDT), as a Postdoctoral Researcher under the supervision of Prof. Jie Yu. Currently, he is an Assistant Research Fellow at NUDT.
 Research topic:
 - Intelligent Operating Systems
+</div> </div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/wangshangwen.jpg' alt="sym" width=300></div></div>
@@ -275,7 +284,7 @@ Shangwen Wang received his Ph.D. degree from the National University of Defense 
 - Software Security
 - Software Supply Chain
 He has published papers in highly regarded journals and conferences, such as IEEE TSE, ACM TOSEM, CCS, OOPSLA, ICSE, FSE, ASE, ISSTA, etc. He serves as the associate editor for IEEE TSE, and as reviewers on ACM TOSEM, CCS, ICSE, FSE, ASE, ISSTA, etc.
-
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/zhangyi.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -285,6 +294,7 @@ Yi Zhang received his Ph.D. degree in Computer Science and Technology from the N
 - Unsupervised Learning
 - Agent OS
 He has published more than 20 peer-reviewed papers in conferences and journals such as NeurIPS, ICML, ICCV, ICLR, CVPR, ACM MM, AAAI, IEEE T-PAMI, IEEE T-IP, IEEE T-MM, IEEE T-NNLS, INFFUS, etc.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lijianling.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -293,11 +303,13 @@ Jianling Li received her B.S. in Computer Science and Technology from Northweste
 - Planning for LLM Agents
 - Controllable Generation with LLMs
 - LLM Evaluation and Benchmarking
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lixiaopeng.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
 **Xiaopeng Li**  
 Xiaopeng Li received his Doctor of Engineering degree from National University of Defense Technology in 2026. He is currently a postdoctoral researcher at the same university. His main research interests cover large language model (LLM) editing, LLM-Powered Agents, and LLM-Powered Agent OS.
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/tangyongtao.png' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -307,6 +319,7 @@ Research topics:
 - Embodied AI Operating System
 - Whole-body Control Models & Hardware Abstraction
 - Multi-modal Entity Linking
+</div> </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/dorjetashi.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -319,6 +332,7 @@ Dorje Tashi, Ph.D., is a postdoctoral researcher at the National University of D
 He earned his Ph.D. from Tibet University, where he studied under Academician Nima Zhaxi. He has participated in more than 10 national key R&D programs, key artificial intelligence projects, and provincial- and ministerial-level research projects, and has published over 20 academic papers. He has received the 2023 Tibet Autonomous Region Science and Technology Award (First Prize), the National Scholarship for Doctoral Students, the Doctoral Dissertation Incentive Program of the Computer Branch of the Chinese Institute of Electronics, and the Outstanding Doctoral Dissertation Award from Tibet University, among other honors.
 
 Email: 1336786645@qq.com
+</div> </div>
 
 
 ---
