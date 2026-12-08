@@ -274,10 +274,8 @@ Shangwen Wang received his Ph.D. degree from the National University of Defense 
 - Software Testing
 - Software Security
 - Software Supply Chain
-
 He has published papers in highly regarded journals and conferences, such as IEEE TSE, ACM TOSEM, CCS, OOPSLA, ICSE, FSE, ASE, ISSTA, etc. He serves as the associate editor for IEEE TSE, and as reviewers on ACM TOSEM, CCS, ICSE, FSE, ASE, ISSTA, etc.
-</div>
-</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/zhangyi.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -286,10 +284,7 @@ Yi Zhang received his Ph.D. degree in Computer Science and Technology from the N
 - Machine Learning
 - Unsupervised Learning
 - Agent OS
-
 He has published more than 20 peer-reviewed papers in conferences and journals such as NeurIPS, ICML, ICCV, ICLR, CVPR, ACM MM, AAAI, IEEE T-PAMI, IEEE T-IP, IEEE T-MM, IEEE T-NNLS, INFFUS, etc.
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/lijianling.jpg' alt="sym" width=300></div></div>
 <div class='paper-box-text' markdown="1">
@@ -324,8 +319,6 @@ Dorje Tashi, Ph.D., is a postdoctoral researcher at the National University of D
 He earned his Ph.D. from Tibet University, where he studied under Academician Nima Zhaxi. He has participated in more than 10 national key R&D programs, key artificial intelligence projects, and provincial- and ministerial-level research projects, and has published over 20 academic papers. He has received the 2023 Tibet Autonomous Region Science and Technology Award (First Prize), the National Scholarship for Doctoral Students, the Doctoral Dissertation Incentive Program of the Computer Branch of the Chinese Institute of Electronics, and the Outstanding Doctoral Dissertation Award from Tibet University, among other honors.
 
 Email: 1336786645@qq.com
-</div>
-</div>
 
 
 ---
