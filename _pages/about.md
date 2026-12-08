@@ -185,7 +185,7 @@ The TMG research group is a vibrant and innovative team dedicated to advancing t
 - **2024** 第四届厦门国际银行数创金融杯建模大赛，铜奖
 - **2025** 2025中国研究生操作系统开源创新大赛，全国二等奖
 - **2025** 第三届开放原子大赛，全国二等奖、三等奖
-- **2026** 第三届开放原子大赛，全国二等奖、三等奖
+- **2026** 第三届中国研究生操作系统开源创新大赛暨开放原子大赛操作系统专项赛 全国亚军、季军、二等奖、三等奖
 
 # 🧑‍💻 Team Members
 
@@ -351,7 +351,7 @@ Email: 1336786645@qq.com
 ## 🥈 Master Students
 
 - **Wei Li** ｜ LLM Fine-tuning ｜ liweil@nudt.edu.cn
-- **Qingxiao Zhang** ｜ LLM Inference Acceleration ｜ zhangqxnudt@nudt.ecu.cn
+- **Qingxiao Zhang** ｜ LLM Inference Acceleration ｜ zhangqxnudt@nudt.edu.cn
 - **Jiahao Zhong** ｜ GPU Software Stack ｜ zhongjiahao2@nudt.edu.cn
 - **Guojie Liu** ｜ Graph Retrieval-Augmented Generation ｜ liuguojie@nudt.edu.cn
 - **Shuai Lu** ｜ Next-generation OS ｜ lushuai@nudt.edu.cn
